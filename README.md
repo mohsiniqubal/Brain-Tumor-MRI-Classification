@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Brain Tumor MRI Classification using TensorFlow & EfficientNetB0
 
 ## Overview
@@ -158,3 +159,7 @@ Email: mohsiniqubal8@gmail.com
 ## License
 
 This project is intended for educational and research purposes only. It should not be used as a substitute for professional medical diagnosis.
+=======
+# Brain-Tumor-MRI-Classification
+This project is a deep learning-based web application that classifies brain MRI images into four categories:  - Glioma - Meningioma - Pituitary Tumor - No Tumor  The model is built using TensorFlow/Keras with Transfer Learning (EfficientNetB0) and deployed as a Streamlit web application
+>>>>>>> 50175062fccb6d95b500c5e403f4fff5add678d9
