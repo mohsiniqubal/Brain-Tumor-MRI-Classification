@@ -1,7 +1,7 @@
 streamlit
 tensorflow==2.21.0
 numpy
-Pillow
+pillow
 scikit-learn
 matplotlib
 seaborn
